@@ -41,3 +41,8 @@ Backup and restore functionality
 Author
 
 Fred Kwaku(Godfred)
+
+<img width="485" height="1080" alt="screenshot1" src="https://github.com/user-attachments/assets/b46f96a2-cbe4-4c4a-9b4f-f87f32bc8b54" />
+<img width="485" height="1080" alt="screenshot2" src="https://github.com/user-attachments/assets/9efcdeb9-2450-447e-b4aa-9f4353eafa42" />
+
+
